@@ -76,7 +76,7 @@ export default function Selection() {
         {/* Header */}
         <div className="flex items-center gap-3 mb-10">
           <button
-            onClick={() => router.back()}
+            onClick={() => router.push('/')}
             className="p-2 rounded-lg border border-gray-200 dark:border-white/10 bg-white dark:bg-white/5 text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
             aria-label="Go back"
           >
